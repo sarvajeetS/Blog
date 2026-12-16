@@ -5,5 +5,5 @@ regardless, the software seems quite cool.. its a rather social site for codes a
 
 
 --------------------------------------------------------------------------------
-Anyways, its a try to of making blog page.
+Anyways, its a basic blog page.
 
